@@ -1,4 +1,4 @@
 {
-  version = "0.4.70";
-  hash = "sha256-QZaiHxZ1yLewbxoVEQvzk6gKm0DuuenBLgfrggdipgc=";
+  version = "0.4.72";
+  hash = "sha256-tZNlxWt4IEyK6tB8LKBYEjdbcNWUaAGzJ2v9s8khS3c=";
 }
